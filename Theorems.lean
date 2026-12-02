@@ -2,3 +2,4 @@
 import Theorems.ErdosGallai.B
 import Theorems.ErdosGallai.A
 import Theorems.ErdosGallai.Equiv
+import Theorems.ErdosGallai.Necessity
