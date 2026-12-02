@@ -1,0 +1,27 @@
+{
+  "slug": "ErdosGallai",
+  "issue": "TuriMath/erdos-gallai-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, 'Erdős–Gallai theorem', §Statement (Erdős–Gallai 1960); sufficiency proof after Isaak–West, EJC 17 (2010) #N36",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 3},
+  "mathlib_lemmas": [
+    "SimpleGraph.sum_degrees_eq_twice_card_edges",
+    "SimpleGraph.card_neighborFinset_eq_degree",
+    "Finset.exists_max_image",
+    "Finset.exists_min_image",
+    "Finset.sum_le_card_nsmul",
+    "Finset.card_nsmul_le_sum",
+    "Finset.sum_inter_add_sum_sdiff",
+    "Finset.card_sdiff_add_card_inter",
+    "Finset.sum_compl_add_sum",
+    "Sym2.eq_iff",
+    "Sym2.mk_isDiag_iff",
+    "Nat.even_mul_succ_self"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Necessity: double counting + handshaking. Sufficiency: EG inequalities imply Koren's Edge-Count Criterion (subset-EG via a top-k sum lemma, then counting), and ECC + even sum imply graphic by Isaak–West's induction on |W| + sum: drop a zero entry, or subtract 1 from a largest entry X and a smallest entry Y, realize, add edge XY (after one 2-switch X-u, Y-z / u-z if XY is already an edge). The paper's WLOG reductions on (I, J) became a strong induction on |I|+|J|; parity is used in exactly one case (I ⊇ {X,Y}, I ∪ J = W). Graphs are loopless Finset (Sym2 α) edge sets over a fixed vertex type with an active set W, which avoids subtype transport. First two prove turns failed: no accessible paper proof (Choudum/TVW paywalled); Hilbert supplied Isaak–West."
+}
